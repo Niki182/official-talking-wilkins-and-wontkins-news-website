@@ -9,9 +9,9 @@
     width: 500px;
     display: flex;
     align-items: center;
-    border: 6px solid #727272;
+    border: 4px solid #2c2b2b;
     overflow: hidden;
-    border-radius: 7px;
+    border-radius: 2px;
     background-color: black;
 }
 
@@ -41,20 +41,25 @@
 .slider_controls button {
     height: 30px;
     width: 30px;
-    border-radius: 50%;
+    border-radius: 6px;
     cursor: pointer;
-    transition: 0.8s;
-    border: 2px solid #c0c0c0;
 }
 
 .prev,
 .next {
     margin: 0 10px;
-    background: linear-gradient(to bottom, #959595 6%, #727272, #5c5c5c, #303030);
+    background: #0d0d0d;
     color: white;
+    border: none;
 }
 
 .slider_controls button:hover {
+    background: linear-gradient(to bottom, #252525 6%, #0d0d0d 90%);
     filter: brightness(1.2);
-    transition: 0.8s;
+    transform: scale(1.1);
+    border: 2px solid #0d0d0d;
+}
+
+.slider_controls:active {
+    transform: scale(0.95);
 }
